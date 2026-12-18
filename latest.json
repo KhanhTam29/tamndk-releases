@@ -1,7 +1,7 @@
 {
   "version": "0.2.0",
-  "build": "20261113.153810",
+  "build": "20261218.164307",
   "installer": "TamNDK-Setup-0.2.0.exe",
-  "sha256": "c6f3f010946e25e0970a0cf6cd34058501138b1ae3323715ca9a45d91c858cc9",
+  "sha256": "9ba16e1d014c4e732475328bca5bfc0165d714d64ccdf03f1a0ada917aad51d1",
   "downloadUrl": "https://github.com/KhanhTam29/tamndk-releases/releases/download/v0.2.0/TamNDK-Setup-0.2.0.exe"
 }
